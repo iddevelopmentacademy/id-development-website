@@ -405,3 +405,9 @@ input:focus,select:focus,textarea:focus{
   margin-bottom: 14px;
   display: block;
 }
+
+/* Fit the 6-item menu (with Activities) on one line on desktop */
+@media (min-width:921px){
+  .nav-links{gap:4px}
+  .nav-links a{padding:12px 11px}
+}
