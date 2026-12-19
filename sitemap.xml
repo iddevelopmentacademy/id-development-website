@@ -20,4 +20,18 @@
   <url><loc>https://id-development.netlify.app/contact.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://id-development.netlify.app/privacy-policy.html</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://id-development.netlify.app/cookie-policy.html</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/team.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/erasmus-partner.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-classroom-management.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-communication-collaboration.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-effective-teaching.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-emotional-intelligence.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-inclusive-education.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-innovative-teaching.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-sel.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/course-student-wellbeing.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/activity-bansko-english-teaching-2026.html</loc><priority>0.6</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/activity-bansko-innovative-teaching-2026.html</loc><priority>0.6</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/activity-notebooklm-essentials-2026.html</loc><priority>0.6</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://id-development.netlify.app/activity-stem-education-2026.html</loc><priority>0.6</priority><changefreq>yearly</changefreq></url>
 </urlset>

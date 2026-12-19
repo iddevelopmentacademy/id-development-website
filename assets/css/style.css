@@ -171,3 +171,13 @@ img { display: block; max-width: 100%; }
   margin-bottom: 12px;
   display: block;
 }
+
+/* Keep the 8-item main menu on one line between tablet and desktop widths */
+@media (min-width: 981px) and (max-width: 1240px) {
+  .nav-wrap { gap: 14px; }
+  .site-nav { gap: 2px; }
+  .site-nav a { padding: 10px 9px; font-size: 0.95rem; }
+}
+@media (min-width: 981px) and (max-width: 1040px) {
+  .site-nav a { padding: 9px 7px; font-size: 0.9rem; }
+}

@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
         `${message}`
       );
 
-      window.location.href = `mailto:id.development@yahoo.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:iddevelopmentacademy@gmail.com?subject=${subject}&body=${body}`;
 
       if (statusMessage) {
         statusMessage.textContent = 'We are opening your email app so you can send the message.';
